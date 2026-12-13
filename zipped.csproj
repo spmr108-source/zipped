@@ -31,7 +31,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <Folder Include="textures\blocks\leaves\iron\" />
+	  <None Include="skeleton\ik_and_bones.csproj" />
 	</ItemGroup>
 
 </Project>
